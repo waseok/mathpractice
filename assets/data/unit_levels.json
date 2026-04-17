@@ -1,0 +1,86 @@
+{
+  "g2s1_add_2digit_no_carry": {
+    "title": "두 자리 수 덧셈 - 받아올림 없음",
+    "question_type": "short_answer",
+    "operand_range": [10, 99],
+    "difficulty": {
+      "easy": {"max": 40},
+      "normal": {"max": 70},
+      "hard": {"max": 99}
+    },
+    "answer_judgement": "정수 동일 비교",
+    "wrong_traps": ["일의 자리만 더함", "십의 자리 자리올림 누락"]
+  },
+  "g2s1_add_2digit_carry_once": {
+    "title": "두 자리 수 덧셈 - 받아올림 한 번",
+    "question_type": "short_answer",
+    "operand_range": [10, 99],
+    "difficulty": {
+      "easy": {"carry_position": "ones"},
+      "normal": {"carry_position": "ones"},
+      "hard": {"carry_position": "mixed"}
+    },
+    "answer_judgement": "정수 동일 비교",
+    "wrong_traps": ["받아올림 누락", "받아올림 후 십의 자리 누락"]
+  },
+  "g2s1_sub_2digit_no_borrow": {
+    "title": "두 자리 수 뺄셈 - 받아내림 없음",
+    "question_type": "short_answer",
+    "operand_range": [10, 99],
+    "difficulty": {
+      "easy": {"gap_max": 10},
+      "normal": {"gap_max": 30},
+      "hard": {"gap_max": 60}
+    },
+    "answer_judgement": "정수 동일 비교",
+    "wrong_traps": ["큰 수-작은 수 순서 오류", "일의 자리 계산 실수"]
+  },
+  "g2s1_sub_2digit_borrow_once": {
+    "title": "두 자리 수 뺄셈 - 받아내림 한 번",
+    "question_type": "short_answer",
+    "operand_range": [10, 99],
+    "difficulty": {
+      "easy": {"borrow_position": "ones"},
+      "normal": {"borrow_position": "ones"},
+      "hard": {"borrow_position": "mixed"}
+    },
+    "answer_judgement": "정수 동일 비교",
+    "wrong_traps": ["받아내림 후 십의 자리 감소 누락", "음수 결과 생성 오개념"]
+  },
+  "g4s2_fraction_same_den": {
+    "title": "분모가 같은 분수의 덧셈/뺄셈",
+    "question_type": "short_answer",
+    "operand_range": [1, 12],
+    "difficulty": {
+      "easy": {"denominators": [2, 3, 4]},
+      "normal": {"denominators": [5, 6, 8]},
+      "hard": {"denominators": [9, 10, 12]}
+    },
+    "answer_judgement": "기약분수 정규화 후 비교",
+    "wrong_traps": ["분모끼리 더함", "약분 누락"]
+  },
+  "g5s2_decimal_mul": {
+    "title": "소수의 곱셈",
+    "question_type": "short_answer",
+    "operand_range": [1, 100],
+    "difficulty": {
+      "easy": {"decimal_places": 1},
+      "normal": {"decimal_places": 2},
+      "hard": {"decimal_places": 3}
+    },
+    "answer_judgement": "허용 오차 1e-9 비교",
+    "wrong_traps": ["소수점 자리수 오개념", "정수 곱셈 후 소수점 이동 오류"]
+  },
+  "g6s1_fraction_div": {
+    "title": "분수의 나눗셈",
+    "question_type": "short_answer",
+    "operand_range": [1, 20],
+    "difficulty": {
+      "easy": {"proper_fraction_only": true},
+      "normal": {"mixed_fraction": true},
+      "hard": {"includes_whole_number": true}
+    },
+    "answer_judgement": "기약분수 정규화 후 비교",
+    "wrong_traps": ["역수 취하기 누락", "나눗셈을 곱셈으로 바꾸지 못함"]
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "template_id": "add_two_digit",
+    "unit_ref": "g2s1_add_2digit_no_carry",
+    "expression": "{a} + {b} = ?",
+    "constraints": {"a_min": 10, "a_max": 99, "b_min": 10, "b_max": 99, "carry": false}
+  },
+  {
+    "template_id": "sub_two_digit_non_negative",
+    "unit_ref": "g2s1_sub_2digit_borrow_once",
+    "expression": "{a} - {b} = ?",
+    "constraints": {"a_min": 20, "a_max": 99, "b_min": 10, "b_max": 89, "result_non_negative": true}
+  },
+  {
+    "template_id": "multiply_times_table",
+    "unit_ref": "g2s2_times_table",
+    "expression": "{a} × {b} = ?",
+    "constraints": {"a_min": 2, "a_max": 9, "b_min": 1, "b_max": 9}
+  },
+  {
+    "template_id": "divide_exact",
+    "unit_ref": "g3s1_div_basic",
+    "expression": "{a} ÷ {b} = ?",
+    "constraints": {"a_min": 6, "a_max": 81, "b_min": 2, "b_max": 9, "exact_division_only": true}
+  },
+  {
+    "template_id": "fraction_same_den_add",
+    "unit_ref": "g4s2_fraction_same_den",
+    "expression": "{n1}/{d} + {n2}/{d} = ?",
+    "constraints": {"denominator_set": [2, 3, 4, 5, 6, 8, 10, 12], "proper_fraction": true}
+  },
+  {
+    "template_id": "decimal_mul",
+    "unit_ref": "g5s2_decimal_mul",
+    "expression": "{a} × {b} = ?",
+    "constraints": {"decimal_places": [1, 2, 3], "a_min": 0.1, "a_max": 9.9, "b_min": 0.1, "b_max": 9.9}
+  }
+]

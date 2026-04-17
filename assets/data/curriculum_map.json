@@ -1,0 +1,134 @@
+[
+  {
+    "grade": 1,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "9까지의 수와 한 자리 수 덧셈·뺄셈 기초",
+    "achievement_summary": "수의 개념, 순서, 분해·합성과 한 자리 수 덧셈·뺄셈의 의미를 이해한다.",
+    "app_level_refs": ["g1s1_num_order", "g1s1_make_break_9", "g1s1_add_sub_single"],
+    "allowed_question_types": ["short_answer", "fill_blank"],
+    "operands_range": [0, 9],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "10을 넘는 수와 받아올림·받아내림 기초",
+    "achievement_summary": "두 자리 수 기초와 10을 경계로 한 덧셈·뺄셈 계산 원리를 이해한다.",
+    "app_level_refs": ["g1s2_to20_add", "g1s2_to20_sub", "g1s2_missing_number"],
+    "allowed_question_types": ["short_answer", "fill_blank"],
+    "operands_range": [0, 20],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "세 자리 수와 두 자리 수 덧셈·뺄셈",
+    "achievement_summary": "자릿값을 바탕으로 두 자리 수 연산과 세 수의 덧셈·뺄셈을 수행한다.",
+    "app_level_refs": ["g2s1_add_2digit_no_carry", "g2s1_add_2digit_carry_once", "g2s1_sub_2digit_no_borrow", "g2s1_sub_2digit_borrow_once"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [10, 99],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "곱셈구구와 곱셈 관계 확장",
+    "achievement_summary": "곱셈구구를 이해하고 한 자리 수 곱셈 및 덧셈·뺄셈 관계를 활용한다.",
+    "app_level_refs": ["g2s2_times_table", "g2s2_word_multiply", "g2s2_mixed_add_sub"],
+    "allowed_question_types": ["short_answer", "multiple_choice"],
+    "operands_range": [1, 9],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "세 자리 수 연산과 나눗셈 기초",
+    "achievement_summary": "세 자리 수 덧셈·뺄셈, 두 자리 수 곱셈 기초와 나눗셈의 의미를 이해한다.",
+    "app_level_refs": ["g3s1_add_sub_3digit", "g3s1_mul_2digit_1digit", "g3s1_div_basic"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 999],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "분수·소수의 기초와 사칙 연계",
+    "achievement_summary": "분수와 소수의 기초 개념을 바탕으로 간단한 덧셈·뺄셈을 수행한다.",
+    "app_level_refs": ["g3s2_fraction_unit", "g3s2_decimal_tenths", "g3s2_fraction_decimal_compare"],
+    "allowed_question_types": ["short_answer", "multiple_choice"],
+    "operands_range": [1, 100],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "큰 수, 곱셈·나눗셈 확장",
+    "achievement_summary": "큰 수를 다루고 곱셈·나눗셈 계산 원리를 확장한다.",
+    "app_level_refs": ["g4s1_large_number", "g4s1_mul_2digit_2digit", "g4s1_div_2digit"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 10000],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "분수의 덧셈과 뺄셈",
+    "achievement_summary": "분모가 같은/다른 분수의 덧셈·뺄셈을 계산한다.",
+    "app_level_refs": ["g4s2_fraction_same_den", "g4s2_fraction_diff_den_simple", "g4s2_fraction_mixed"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 20],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 5,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "약분·통분과 분수·소수 연산",
+    "achievement_summary": "약분과 통분을 바탕으로 분수·소수의 덧셈·뺄셈을 수행한다.",
+    "app_level_refs": ["g5s1_reduce_expand", "g5s1_fraction_add_sub", "g5s1_decimal_add_sub"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 100],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 5,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "분수의 곱셈과 소수의 곱셈",
+    "achievement_summary": "분수의 곱셈과 소수의 곱셈 계산 원리를 이해하고 계산한다.",
+    "app_level_refs": ["g5s2_fraction_mul", "g5s2_decimal_mul", "g5s2_mixed_mul"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 100],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 6,
+    "semester": 1,
+    "domain": "수와 연산",
+    "unit_name": "분수의 나눗셈과 소수의 나눗셈",
+    "achievement_summary": "분수와 소수의 나눗셈 계산을 다양한 형태로 수행한다.",
+    "app_level_refs": ["g6s1_fraction_div", "g6s1_decimal_div", "g6s1_div_mixed"],
+    "allowed_question_types": ["short_answer"],
+    "operands_range": [1, 100],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  },
+  {
+    "grade": 6,
+    "semester": 2,
+    "domain": "수와 연산",
+    "unit_name": "비와 비율 연산 강화",
+    "achievement_summary": "비, 비율, 비례식 해결을 위해 필요한 사칙 연산을 통합적으로 적용한다.",
+    "app_level_refs": ["g6s2_ratio_basic", "g6s2_ratio_rate", "g6s2_proportion"],
+    "allowed_question_types": ["short_answer", "multiple_choice"],
+    "operands_range": [1, 1000],
+    "difficulty_levels": ["easy", "normal", "hard"]
+  }
+]
